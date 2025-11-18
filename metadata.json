@@ -1,0 +1,5 @@
+{
+  "name": "AI Background Remover",
+  "description": "An application that uses AI to remove the background from an image and provides a transparent PNG for download.",
+  "requestFramePermissions": []
+}
